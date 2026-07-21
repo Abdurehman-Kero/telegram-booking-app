@@ -1,0 +1,1175 @@
+/* ==========================
+   ADMIN GLOBAL
+========================== */
+
+
+.admin-container {
+
+    padding:20px;
+
+    padding-bottom:100px;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+
+.admin-title {
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    color:var(--primary-color);
+
+}
+
+
+
+.admin-header {
+
+    margin-bottom:25px;
+
+}
+
+
+
+.admin-header p {
+
+    color:var(--secondary-text);
+
+}
+
+
+
+/* ==========================
+   ADMIN ACTION
+========================== */
+
+
+.admin-action {
+
+    margin-bottom:30px;
+
+}
+
+
+
+.admin-action button,
+.manage-btn {
+
+
+    width:100%;
+
+    background:var(--primary-color);
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+
+
+
+
+.admin-action button:hover {
+
+    opacity:.85;
+
+}
+
+
+
+
+
+
+/* ==========================
+   ADMIN STATISTICS
+========================== */
+
+
+.admin-stats-grid {
+
+
+    display:grid;
+
+
+    grid-template-columns:repeat(2,1fr);
+
+
+    gap:15px;
+
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+
+
+.admin-stat-card {
+
+
+    background:var(--card-bg);
+
+
+    color:var(--text-color);
+
+
+    border-radius:22px;
+
+
+    padding:18px;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:15px;
+
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+
+.stat-icon {
+
+
+    width:55px;
+
+
+    height:55px;
+
+
+    border-radius:18px;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    font-size:28px;
+
+
+}
+
+
+
+
+.stat-icon.users {
+
+    background:#dbeafe;
+
+}
+
+
+
+.stat-icon.bookings {
+
+    background:#dcfce7;
+
+}
+
+
+
+.stat-icon.pending {
+
+    background:#fef3c7;
+
+}
+
+
+
+.stat-icon.services {
+
+    background:#ede9fe;
+
+}
+
+
+
+
+.stat-content p {
+
+
+    margin:0;
+
+
+    color:var(--secondary-text);
+
+
+    font-size:14px;
+
+
+}
+
+
+
+.stat-content h2 {
+
+
+    margin:5px 0 0;
+
+
+    font-size:25px;
+
+
+    color:var(--text-color);
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   ADMIN CARDS
+========================== */
+
+
+.admin-card,
+.admin-management-card,
+.service-card-admin,
+.service-form-card,
+.admin-empty {
+
+
+    background:var(--card-bg);
+
+
+    color:var(--text-color);
+
+
+    border-radius:20px;
+
+
+    padding:20px;
+
+
+    margin-bottom:20px;
+
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+
+.admin-card h3,
+.service-card-admin h3 {
+
+
+    color:var(--text-color);
+
+}
+
+
+
+
+
+.admin-section-title {
+
+
+    margin-top:25px;
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   BOOKING INFO
+========================== */
+
+
+.booking-info {
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:8px;
+
+
+    margin-top:15px;
+
+
+    color:var(--secondary-text);
+
+
+}
+
+
+
+
+
+.admin-card p {
+
+
+    color:var(--text-color);
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================
+   STATUS
+========================== */
+
+
+.status {
+
+
+    display:inline-block;
+
+
+    width:max-content;
+
+
+    padding:6px 12px;
+
+
+    border-radius:20px;
+
+
+    font-size:12px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+.status.pending {
+
+
+    background:#fef3c7;
+
+    color:#92400e;
+
+}
+
+
+
+.status.approved {
+
+
+    background:#dcfce7;
+
+    color:#166534;
+
+}
+
+
+
+.status.cancelled {
+
+
+    background:#fee2e2;
+
+    color:#991b1b;
+
+}
+
+
+
+
+
+
+
+
+/* ==========================
+   BUTTONS
+========================== */
+
+
+.admin-buttons {
+
+
+    display:flex;
+
+
+    gap:10px;
+
+
+    margin-top:20px;
+
+
+}
+
+
+
+.admin-buttons button {
+
+
+    flex:1;
+
+
+    border:none;
+
+
+    padding:10px 16px;
+
+
+    border-radius:10px;
+
+
+    cursor:pointer;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+.approve-btn {
+
+
+    background:#0C9E1B;
+
+
+    color:white;
+
+
+}
+
+
+
+
+.reject-btn,
+.delete-btn {
+
+
+    background:#dc2626;
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+.cancel-btn {
+
+
+    background:#6b7280;
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   SERVICE FORM
+========================== */
+
+
+.service-form-card {
+
+
+    padding:25px;
+
+
+}
+
+
+
+
+.service-form-card label {
+
+
+    display:block;
+
+
+    margin-top:15px;
+
+
+    margin-bottom:5px;
+
+
+    font-weight:600;
+
+
+    color:var(--text-color);
+
+
+}
+
+
+
+
+
+.service-form-card input,
+.service-form-card textarea {
+
+
+    width:100%;
+
+
+    padding:12px;
+
+
+    border-radius:12px;
+
+
+    border:
+
+    1px solid rgba(128,128,128,.3);
+
+
+    background:var(--card-bg);
+
+
+    color:var(--text-color);
+
+
+}
+
+
+
+.service-form-card textarea {
+
+
+    min-height:100px;
+
+
+    resize:none;
+
+
+}
+
+
+
+
+
+
+.form-actions {
+
+
+    display:flex;
+
+
+    gap:10px;
+
+
+    margin-top:20px;
+
+
+}
+
+
+
+
+.form-actions button {
+
+
+    flex:1;
+
+
+}
+
+
+
+
+
+
+/* ==========================
+   EMPTY STATE
+========================== */
+
+
+.admin-empty {
+
+
+    text-align:center;
+
+
+    color:var(--secondary-text);
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================
+   TELEGRAM DARK MODE FIX
+========================== */
+
+
+@media(prefers-color-scheme:dark){
+
+
+
+.admin-card,
+.admin-management-card,
+.service-card-admin,
+.service-form-card,
+.admin-stat-card,
+.admin-empty {
+
+
+    background:#242f3d;
+
+
+    color:#ffffff;
+
+
+}
+
+
+
+
+
+.admin-card h3,
+.admin-card p,
+.service-card-admin h3,
+.stat-content h2 {
+
+
+    color:#ffffff;
+
+
+}
+
+
+
+
+
+.booking-info {
+
+
+    color:#cbd5e1;
+
+
+}
+
+
+
+
+
+.stat-content p {
+
+
+    color:#cbd5e1;
+
+
+}
+
+
+
+
+
+.status.pending {
+
+
+    background:#78350f;
+
+    color:#fde68a;
+
+}
+
+
+
+
+
+.status.approved {
+
+
+    background:#14532d;
+
+    color:#bbf7d0;
+
+}
+
+
+
+
+
+.status.cancelled {
+
+
+    background:#7f1d1d;
+
+    color:#fecaca;
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+
+@media(max-width:600px){
+
+
+    .admin-container{
+
+        padding:15px;
+
+    }
+
+
+
+    .admin-title{
+
+        font-size:22px;
+
+    }
+
+
+
+    .admin-stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+}
+/* ==========================
+   ADMIN SERVICES PAGE
+========================== */
+
+
+.admin-services-container {
+
+
+    padding:20px;
+
+
+    padding-bottom:100px;
+
+
+}
+
+
+
+.admin-services-header {
+
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+.admin-services-header h1 {
+
+
+    color:var(--primary-color);
+
+
+}
+
+
+
+.admin-services-header p {
+
+
+    color:var(--secondary-text);
+
+
+}
+
+
+
+
+
+
+/* Add Service Button */
+
+
+.add-service-btn {
+
+
+    width:100%;
+
+
+    background:var(--primary-color);
+
+
+    color:white;
+
+
+    border:none;
+
+
+    padding:14px;
+
+
+    border-radius:15px;
+
+
+    font-weight:600;
+
+
+    cursor:pointer;
+
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+
+
+
+
+
+/* Services List */
+
+
+.services-list {
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:18px;
+
+
+}
+
+
+
+
+
+
+
+/* Service Card */
+
+
+.admin-service-card {
+
+
+    background:var(--card-bg);
+
+
+    color:var(--text-color);
+
+
+
+    padding:20px;
+
+
+
+    border-radius:22px;
+
+
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.08);
+
+
+
+}
+
+
+
+
+
+
+.admin-service-card h3 {
+
+
+    color:var(--text-color);
+
+
+    margin-top:0;
+
+
+    margin-bottom:8px;
+
+
+}
+
+
+
+
+
+
+
+.admin-service-card p {
+
+
+    color:var(--secondary-text);
+
+
+    line-height:1.5;
+
+
+}
+
+
+
+
+
+
+
+.service-details {
+
+
+    display:flex;
+
+
+    justify-content:space-between;
+
+
+    margin:15px 0;
+
+
+    color:var(--secondary-text);
+
+
+}
+
+
+
+
+
+
+
+
+/* Action Buttons */
+
+
+.service-actions {
+
+
+    display:flex;
+
+
+    gap:10px;
+
+
+}
+
+
+
+
+
+.edit-btn {
+
+
+    flex:1;
+
+
+    background:#2563eb;
+
+
+    color:white;
+
+
+    border:none;
+
+
+    padding:10px;
+
+
+    border-radius:12px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+.delete-btn {
+
+
+    flex:1;
+
+
+    background:#dc2626;
+
+
+    color:white;
+
+
+    border:none;
+
+
+    padding:10px;
+
+
+    border-radius:12px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================
+   TELEGRAM DARK MODE FIX
+========================== */
+
+
+@media(prefers-color-scheme:dark){
+
+
+
+.admin-services-container h1 {
+
+
+    color:#4ade80;
+
+
+}
+
+
+
+
+
+.admin-service-card {
+
+
+    background:#242f3d;
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+.admin-service-card h3 {
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+.admin-service-card p {
+
+
+    color:#cbd5e1;
+
+
+}
+
+
+
+
+
+.service-details {
+
+
+    color:#cbd5e1;
+
+
+}
+
+
+
+}
